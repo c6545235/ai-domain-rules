@@ -40,6 +40,6 @@ suffix:mistral.ai
 suffix:cohere.ai
 suffix:huggingface.co
 # 国际版千问 / Today / WorkBuddy 国际（你配置的需走海外代理的域名）
-suffix:qwenwork.ai
+# qwenwork.ai routed separately via QwenIntl group (Hy2-198.104.93.123)
 suffix:today.ai
 full:workbuddy.ai
