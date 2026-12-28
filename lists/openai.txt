@@ -1,0 +1,12 @@
+# OpenAI / ChatGPT / Codex 全部域名（必须走同一个海外出口）
+suffix:openai.com
+suffix:chatgpt.com
+suffix:oaistatic.com
+suffix:oaiusercontent.com
+suffix:chatgpt.livekit.cloud
+suffix:sora.com
+suffix:openaiapi-site.azureedge.net
+full:auth.openai.com
+full:api.openai.com
+full:chat.openai.com
+full:ab.chatgpt.com
