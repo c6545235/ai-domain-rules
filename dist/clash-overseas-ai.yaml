@@ -32,6 +32,6 @@ payload:
   - DOMAIN-SUFFIX,mistral.ai
   - DOMAIN-SUFFIX,cohere.ai
   - DOMAIN-SUFFIX,huggingface.co
-  - DOMAIN,qwenwork.com
+  - DOMAIN-SUFFIX,qwenwork.ai
   - DOMAIN-SUFFIX,today.ai
   - DOMAIN,workbuddy.ai
