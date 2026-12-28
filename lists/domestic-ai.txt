@@ -1,0 +1,16 @@
+# 国内 AI 直连域名
+suffix:tongyi.aliyun.com
+suffix:qianwen.aliyun.com
+suffix:dashscope.aliyuncs.com
+suffix:bailian.aliyuncs.com
+suffix:qwenwork.cn
+suffix:xiaohuanxiong.com
+suffix:sensetime.com
+suffix:sensenova.cn
+suffix:deepseek.com
+suffix:moonshot.cn
+suffix:kimi.com
+suffix:bigmodel.cn
+suffix:zhipuai.cn
+suffix:doubao.com
+suffix:loomy.xunfei.cn
