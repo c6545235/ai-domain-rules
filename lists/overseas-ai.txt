@@ -1,0 +1,45 @@
+# 海外 AI 域名总表（供 Honk / dae 使用，前缀 suffix: 或 full:）
+# OpenAI 系列
+suffix:openai.com
+suffix:chatgpt.com
+suffix:oaistatic.com
+suffix:oaiusercontent.com
+suffix:chatgpt.livekit.cloud
+suffix:sora.com
+full:auth.openai.com
+full:api.openai.com
+# Anthropic / Claude
+suffix:anthropic.com
+suffix:claude.ai
+suffix:claude.com
+# Google AI / Gemini / AI Studio / Antigravity
+full:gemini.google.com
+full:aistudio.google.com
+suffix:generativelanguage.googleapis.com
+suffix:alkalimakersuite.googleapis.com
+full:antigravity.google
+full:makersuite.google.com
+full:ai.google.dev
+# xAI / Grok
+suffix:x.ai
+suffix:grok.com
+# Cursor
+suffix:cursor.com
+suffix:cursor.sh
+# Windsurf / Codeium
+suffix:codeium.com
+suffix:windsurf.com
+# 其他主流海外 AI
+suffix:perplexity.ai
+suffix:poe.com
+suffix:openrouter.ai
+suffix:together.ai
+suffix:groq.com
+suffix:fireworks.ai
+suffix:mistral.ai
+suffix:cohere.ai
+suffix:huggingface.co
+# 国际版千问 / Today / WorkBuddy 国际（你配置的需走海外代理的域名）
+full:qwenwork.com
+suffix:today.ai
+full:workbuddy.ai
