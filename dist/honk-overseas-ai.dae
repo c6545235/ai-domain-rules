@@ -1,4 +1,4 @@
-# AI 规则，共 36 个条目。放在 cloudflare 规则之前！
+# AI 规则，共 35 个条目。放在 cloudflare 规则之前！
     domain(suffix:openai.com, suffix:chatgpt.com, suffix:oaistatic.com, suffix:oaiusercontent.com, suffix:chatgpt.livekit.cloud, suffix:sora.com, full:auth.openai.com, full:api.openai.com, suffix:anthropic.com, suffix:claude.ai, suffix:claude.com, full:gemini.google.com, full:aistudio.google.com, suffix:generativelanguage.googleapis.com, suffix:alkalimakersuite.googleapis.com, full:antigravity.google) -> AI(must)
     domain(full:makersuite.google.com, full:ai.google.dev, suffix:x.ai, suffix:grok.com, suffix:cursor.com, suffix:cursor.sh, suffix:codeium.com, suffix:windsurf.com, suffix:perplexity.ai, suffix:poe.com, suffix:openrouter.ai, suffix:together.ai, suffix:groq.com, suffix:fireworks.ai, suffix:mistral.ai, suffix:cohere.ai) -> AI(must)
-    domain(suffix:huggingface.co, suffix:qwenwork.ai, suffix:today.ai, full:workbuddy.ai) -> AI(must)
+    domain(suffix:huggingface.co, suffix:today.ai, full:workbuddy.ai) -> AI(must)
